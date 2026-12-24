@@ -4,8 +4,8 @@
 <link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <style>
-:root{--bg:#f2f6f4;--c:#fff;--t:#10241d;--m:#5d7269;--a:#08775a;--r:#c0392b;--l:#d9e4df;color-scheme:light}
-:root[data-theme=dark]{--bg:#0d1a16;--c:#15271f;--t:#e8f2ee;--m:#93aaa0;--a:#35c79a;--r:#ff7b6b;--l:#294036;color-scheme:dark}
+:root{--bg:#fff;--c:#fff;--t:#17181c;--m:#6b6e76;--a:#1f4fd1;--r:#c0392b;--l:#e6e7eb;color-scheme:light}
+:root[data-theme=dark]{--bg:#101115;--c:#191a20;--t:#f0f1f4;--m:#9da0a9;--a:#7ea2ff;--r:#ff7b6b;--l:#2c2e37;color-scheme:dark}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--t);font:16px -apple-system,system-ui,sans-serif;padding:env(safe-area-inset-top) 0 calc(170px + env(safe-area-inset-bottom))}
 main{max-width:560px;margin:auto;padding:12px}h2{font-size:18px;margin:20px 0 8px}
 .card{background:var(--c);border-radius:14px;padding:14px;margin:8px 0}.g{display:grid;grid-template-columns:1fr 1fr;gap:8px}.g .card{margin:0}
@@ -19,6 +19,11 @@ label{display:block;margin:8px 0;color:var(--m)}label>input,label>select{width:1
 #mic{display:block;margin:-34px auto 4px;width:76px;height:76px;border-radius:50%;font-size:34px}#mic.on{background:var(--r)}
 nav{display:flex}nav button{flex:1;border:0;font-size:13px}nav .sel{color:var(--a);font-weight:700}
 dialog{background:var(--c);color:var(--t);border:0;border-radius:16px;width:min(94vw,480px)}
+.sum{display:flex;justify-content:space-between;gap:6px;margin-bottom:8px}.sum b{display:block}
+.chart{display:flex;align-items:flex-end;gap:6px;height:220px;margin:16px 0;overflow-x:auto}
+.col{flex:1 0 34px;max-width:54px;border-radius:8px 8px 4px 4px;display:flex;align-items:flex-end;justify-content:center;padding-bottom:6px;min-height:36px}
+.item{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--l)}.grow{flex:1;min-width:0}.end{text-align:right}
+.ic{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;flex:none}h3{font-size:14px;color:var(--m);margin:20px 0 0}
 @media print{#dock,.np{display:none}body{padding:0}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
 </style>
 <main id="app"></main>
